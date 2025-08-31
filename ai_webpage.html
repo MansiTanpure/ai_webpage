@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Innovations</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: #f8fafc;
+      text-align: center;
+    }
+    header {
+      background: linear-gradient(90deg, #1e40af, #3b82f6);
+      padding: 40px;
+      color: white;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    section {
+      padding: 50px 20px;
+    }
+    h2 {
+      color: #38bdf8;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      margin: 20px auto;
+      max-width: 700px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+    }
+    img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      margin-top: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    button {
+      padding: 12px 24px;
+      margin: 10px;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(59,130,246,0.6);
+    }
+    button:hover {
+      background: #2563eb;
+      transform: scale(1.08);
+      box-shadow: 0 0 20px rgba(59,130,246,0.9);
+    }
+    footer {
+      background: linear-gradient(90deg, #1e293b, #334155);
+      padding: 20px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🤖 AI Innovations</h1>
+    <p>Exploring the Future with Artificial Intelligence</p>
+  </header>
+
+  <section style="background: #111827;">
+    <h2>About AI</h2>
+    <div class="card">
+      <p>
+        Artificial Intelligence (AI) is transforming industries by enabling
+        machines to think, learn, and adapt like humans. From self-driving
+        cars to medical diagnostics, AI is shaping our future.
+      </p>
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800" alt="AI Abstract">
+    </div>
+  </section>
+
+  <section style="background: #0f172a;">
+    <h2>Applications of AI</h2>
+    <div class="card">
+      <ul style="list-style:none; padding:0; font-size:1.1rem;">
+        <li>🔍 Machine Learning</li>
+        <li>🧠 Natural Language Processing</li>
+        <li>🚗 Self-Driving Cars</li>
+        <li>🏥 Healthcare Diagnostics</li>
+        <li>🤝 AI Assistants</li>
+      </ul>
+      
+
+
+
+    </div>
+  </section>
+
+  <section style="background: #111827;">
+    <h2>AI Actions</h2>
+    <div class="card">
+      <p>Try out some AI-powered interactions:</p>
+      <!-- Button 1: Random Quote -->
+      <button onclick="showAIQuote()">Get AI Quote</button>
+      <p id="quote" style="margin-top:15px; font-style:italic;"></p>
+
+      <!-- Button 2: Alert Message -->
+      <button onclick="showAlert()">Show Alert</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 AI Innovations | Designed by Mansi 🚀
+  </footer>
+
+  <script>
+    const quotes = [
+      "AI is not here to replace us, but to empower us.",
+      "The future belongs to those who embrace Artificial Intelligence.",
+      "AI is the electricity of the 21st century.",
+      "With AI, the impossible becomes possible.",
+      "Intelligence is not just human anymore."
+    ];
+    function showAIQuote() {
+      const random = Math.floor(Math.random() * quotes.length);
+      document.getElementById("quote").innerText = quotes[random];
+    }
+
+    function showAlert() {
+      alert("🚀 AI says: Keep learning, keep innovating!");
+    }
+  </script>
+</body>
+</html>
